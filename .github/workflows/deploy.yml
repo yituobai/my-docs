@@ -7,7 +7,6 @@ on:
     paths:
       - 'docs/**'  # docs目录变化时触发
       - 'mkdocs.yml'  # 配置文件变化时触发
-      - '.github/workflows/deploy.yml'
 
 permissions:
   contents: write  # 允许工作流将构建结果写入部署分支
